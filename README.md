@@ -316,3 +316,77 @@ Esta técnica resulta útil para estudiar las
 correcciones de seguridad y comprender qué cambios
 se han introducido entre distintas versiones
 de un mismo programa.
+
+## 13. Verificación de integridad de las evidencias
+
+### 13.1. Comprobación mediante SHA-256
+
+Durante la práctica he realizado una comprobación
+de integridad de los archivos utilizados en la
+investigación mediante el algoritmo SHA-256.
+
+Para ello he utilizado la herramienta sha256sum,
+que permite calcular una huella digital de los
+archivos y comprobar si su contenido se mantiene
+sin modificaciones.
+
+### 13.2. Resultados
+
+He comparado los hashes del archivo original
+y de la copia conservada como evidencia.
+
+El resultado ha sido coincidente, por lo que
+se ha podido verificar que ambos archivos
+mantienen el mismo contenido.
+
+Esta comprobación permite conservar las evidencias
+de forma fiable durante el proceso de investigación.
+
+## 14. Metodología de investigación de vulnerabilidades 0day
+
+### 14.1. Preparación del entorno
+
+Ante la posibilidad de encontrar una vulnerabilidad
+desconocida, comenzaría preparando un entorno
+de laboratorio aislado, utilizando máquinas
+virtuales y herramientas de análisis.
+
+### 14.2. Identificación y detección de fallos
+
+En primer lugar, seleccionaría el programa que
+quiero investigar y estudiaría su funcionamiento.
+
+Posteriormente, utilizaría técnicas de fuzzing
+mediante AFL++ para generar entradas automáticamente
+y detectar posibles comportamientos inesperados.
+
+### 14.3. Reproducción y análisis
+
+Cuando encontrase un fallo, conservaría la entrada
+que lo provoca y trataría de reproducirlo utilizando
+herramientas como AddressSanitizer y GDB.
+
+A continuación, utilizaría técnicas de reversing
+para estudiar el funcionamiento interno del programa
+y localizar el origen del error.
+
+### 14.4. Comparación y corrección
+
+También aplicaría diffing para comparar distintas
+versiones del software e identificar posibles
+modificaciones relacionadas con la vulnerabilidad.
+
+Finalmente, documentaría los resultados, estudiaría
+las posibles medidas correctoras y repetiría las
+pruebas para comprobar que el problema se ha
+solucionado.
+
+### 14.5. Conclusiones
+
+Durante este proyecto he aplicado este flujo
+sobre programas creados expresamente para
+el laboratorio.
+
+Esto me ha permitido comprender las técnicas
+de investigación, aunque no he descubierto
+ni desarrollado un 0day real.
