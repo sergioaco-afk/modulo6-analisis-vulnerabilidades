@@ -238,4 +238,44 @@ comprobar la integridad del archivo y poder
 verificar que no ha sido modificado.
 
 
+## 11. Reversing de un binario
 
+### 11.1. Introducción
+
+El reversing es una técnica que permite estudiar
+el funcionamiento interno de un programa a partir
+de su archivo ejecutable.
+
+En esta práctica he utilizado las herramientas
+objdump y nm para analizar los binarios generados
+durante los ejercicios anteriores.
+
+### 11.2. Análisis con objdump
+
+He utilizado objdump para visualizar las instrucciones
+en ensamblador de la función principal (main).
+
+Este análisis permite observar cómo está construido
+el programa y estudiar las instrucciones que ejecuta.
+
+He realizado el análisis tanto del programa vulnerable
+como de su versión corregida.
+
+### 11.3. Identificación de símbolos con nm
+
+También he utilizado nm para identificar los símbolos
+y las funciones presentes en los ejecutables.
+
+Mediante esta herramienta he podido comprobar
+las funciones utilizadas por cada programa y observar
+las diferencias entre ambas versiones.
+
+### 11.4. Resultados
+
+El análisis ha permitido estudiar la estructura interna
+de los dos binarios y comprender mejor cómo se refleja
+en ensamblador el código desarrollado en C.
+
+Estas comprobaciones sirven como preparación para
+la siguiente práctica, en la que se compararán
+directamente ambos ejecutables mediante diffing.
