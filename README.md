@@ -124,6 +124,54 @@ comprobaciones para limitar el tamaño de la entrada.
 De esta forma, se evita que se copien datos que
 superen la capacidad del búfer.
 
+## 9. Investigación de una vulnerabilidad real: CVE-2021-3156
+
+### 9.1. Descripción de la vulnerabilidad
+
+CVE-2021-3156, conocida como Baron Samedit, es una
+vulnerabilidad que afectó a la herramienta sudo,
+utilizada en sistemas Linux y Unix.
+
+Se trata de un desbordamiento de búfer en la memoria
+dinámica (Heap-Based Buffer Overflow), relacionado
+con el procesamiento de determinados argumentos
+de línea de comandos.
+
+Su explotación podía permitir que un usuario local
+obtuviera privilegios de administrador sin conocer
+la contraseña de otro usuario.
+
+### 9.2. Comprobación de la versión de Sudo
+
+Para estudiar esta vulnerabilidad, he comprobado
+la versión de sudo instalada en mi máquina Kali Linux
+mediante los siguientes comandos:
+
+- sudo --version
+- dpkg-query
+- apt-cache policy sudo
+
+Los resultados mostraron que la versión instalada
+era 1.9.17p2-1.
+
+Al comparar esta versión con el rango de versiones
+upstream afectadas, comprobé que era posterior a
+la versión corregida 1.9.5p2.
+
+Por tanto, la versión instalada no se encontraba
+dentro del rango upstream afectado por esta
+vulnerabilidad.
+
+### 9.3. Consecuencias y medidas correctoras
+
+Esta vulnerabilidad podía comprometer la
+confidencialidad, integridad y disponibilidad
+del sistema, ya que podía permitir a un usuario
+local conseguir privilegios de administrador.
+
+La principal medida correctora consiste en
+actualizar sudo a una versión que incorpore
+el parche de seguridad correspondiente.
 
 
 
