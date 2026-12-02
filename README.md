@@ -68,3 +68,31 @@ los errores de seguridad.
 
 Las fuentes técnicas y los recursos utilizados durante
 la investigación se recopilarán en este apartado.
+
+
+## 7. Metodología de trabajo
+
+Para realizar las prácticas se ha utilizado un entorno
+de laboratorio basado en Kali Linux, donde se han
+desarrollado y analizado diferentes programas en C.
+
+El trabajo se ha organizado en varias fases:
+
+1. Preparación del entorno y comprobación de las herramientas.
+2. Creación y análisis de un programa vulnerable.
+3. Corrección del error y comprobación de su funcionamiento.
+4. Investigación de una vulnerabilidad conocida.
+5. Ejecución de pruebas de fuzzing con AFL++.
+6. Análisis de binarios mediante reversing.
+7. Comparación de versiones mediante diffing.
+8. Documentación de los resultados obtenidos.
+
+Todas las pruebas prácticas se han realizado sobre
+programas y entornos de laboratorio.
+
+
+
+
+
+
+
