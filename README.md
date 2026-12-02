@@ -173,7 +173,69 @@ La principal medida correctora consiste en
 actualizar sudo a una versión que incorpore
 el parche de seguridad correspondiente.
 
+## 10. Fuzzing con AFL++
 
+### 10.1. Introducción
+
+El fuzzing es una técnica de análisis de seguridad
+que consiste en introducir automáticamente diferentes
+datos de entrada en un programa para detectar errores
+o comportamientos inesperados.
+
+Para esta práctica he utilizado AFL++ (American Fuzzy
+Lop), una herramienta que permite automatizar este
+proceso y detectar posibles vulnerabilidades.
+
+### 10.2. Preparación del entorno
+
+He creado un programa de prueba en lenguaje C
+preparado para recibir diferentes entradas.
+
+Posteriormente, he compilado el programa utilizando
+AFL++ y AddressSanitizer para instrumentarlo y
+facilitar la detección de errores de memoria.
+
+También he creado un archivo inicial de entrada
+(seed) que sirve como punto de partida para las
+pruebas automatizadas.
+
+### 10.3. Ejecución del fuzzing
+
+He ejecutado una campaña de fuzzing mediante AFL++,
+utilizando el programa instrumentado como objetivo
+de las pruebas.
+
+Durante la ejecución, la herramienta ha generado
+automáticamente diferentes entradas y ha detectado
+varios fallos de memoria.
+
+Entre los resultados se ha identificado un fallo
+único guardado en el directorio de resultados.
+
+### 10.4. Reproducción y análisis del fallo
+
+Después de localizar la entrada que provocaba el
+fallo, he reproducido el problema utilizando
+AddressSanitizer.
+
+El análisis detectó un error de tipo
+stack-buffer-overflow. El informe indicó que se
+intentó realizar una operación de lectura de 70 bytes
+sobre un búfer reservado de 32 bytes.
+
+Esta prueba permitió identificar el origen del error
+y comprobar la utilidad de AFL++ para detectar
+automáticamente problemas de memoria.
+
+### 10.5. Conservación de evidencias
+
+Finalmente, he localizado y guardado el archivo
+que provocaba el fallo para conservarlo como
+evidencia de la investigación.
+
+También he calculado su hash SHA-256 para
+comprobar la integridad del archivo y poder
+verificar que no ha sido modificado.
 
 
 
