@@ -279,3 +279,40 @@ en ensamblador el código desarrollado en C.
 Estas comprobaciones sirven como preparación para
 la siguiente práctica, en la que se compararán
 directamente ambos ejecutables mediante diffing.
+
+
+## 12. Comparación de binarios mediante Diffing
+
+### 12.1. Introducción
+
+El Diffing es una técnica que permite comparar dos
+versiones de un programa para identificar las
+diferencias existentes entre ellas.
+
+En esta práctica he comparado el desensamblado
+del programa vulnerable con el de su versión
+corregida utilizando la herramienta diff.
+
+### 12.2. Comparación de las versiones
+
+El objetivo ha sido identificar los cambios
+introducidos durante la corrección del programa.
+
+En el análisis se ha observado que la versión
+original utiliza la función strcpy(), que copia
+una cadena sin comprobar previamente su longitud.
+
+Por otro lado, la versión corregida incorpora
+una comprobación previa mediante strlen()
+y realiza la copia utilizando memcpy().
+
+### 12.3. Resultados
+
+La comparación permite observar cómo se ha
+modificado el código para evitar el desbordamiento
+de búfer identificado en la versión vulnerable.
+
+Esta técnica resulta útil para estudiar las
+correcciones de seguridad y comprender qué cambios
+se han introducido entre distintas versiones
+de un mismo programa.
