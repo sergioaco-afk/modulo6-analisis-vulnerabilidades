@@ -90,6 +90,39 @@ El trabajo se ha organizado en varias fases:
 Todas las pruebas prácticas se han realizado sobre
 programas y entornos de laboratorio.
 
+## 8. Análisis de Buffer Overflow
+
+### 8.1. Introducción
+
+Un Buffer Overflow o desbordamiento de búfer es un
+fallo de seguridad que se produce cuando un programa
+intenta introducir más información de la que puede
+almacenar el espacio de memoria reservado.
+
+Este tipo de vulnerabilidad puede provocar errores
+de memoria, cierres inesperados del programa y,
+en determinadas circunstancias, permitir la ejecución
+de código no autorizado.
+
+### 8.2. Desarrollo de la práctica
+
+Para comprender este tipo de vulnerabilidad, he
+desarrollado un programa de prueba en lenguaje C
+que utiliza la función strcpy() para copiar una
+entrada sin comprobar previamente su longitud.
+
+Posteriormente, he analizado el comportamiento
+del programa utilizando herramientas como Checksec
+y GDB.
+
+### 8.3. Corrección de la vulnerabilidad
+
+Después de analizar el programa vulnerable,
+he desarrollado una segunda versión que incorpora
+comprobaciones para limitar el tamaño de la entrada.
+
+De esta forma, se evita que se copien datos que
+superen la capacidad del búfer.
 
 
 
