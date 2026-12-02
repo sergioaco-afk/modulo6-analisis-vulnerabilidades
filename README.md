@@ -124,6 +124,50 @@ comprobaciones para limitar el tamaño de la entrada.
 De esta forma, se evita que se copien datos que
 superen la capacidad del búfer.
 
+### Evidencias de la práctica
+
+A continuación se muestran las capturas del desarrollo práctico del análisis de Buffer Overflow, desde la preparación del programa vulnerable hasta la comprobación de la corrección.
+
+**Evidencia 1**
+
+![Captura 1](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155230.png>)
+
+**Evidencia 2**
+
+![Captura 2](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155255.png>)
+
+**Evidencia 3**
+
+![Captura 3](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155345.png>)
+
+**Evidencia 4**
+
+![Captura 4](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155401.png>)
+
+**Evidencia 5**
+
+![Captura 5](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155519.png>)
+
+**Evidencia 6**
+
+![Captura 6](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155534.png>)
+
+**Evidencia 7**
+
+![Captura 7](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155621.png>)
+
+**Evidencia 8**
+
+![Captura 8](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155701.png>)
+
+**Evidencia 9**
+
+![Captura 9](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155739.png>)
+
+**Evidencia 10**
+
+![Captura 10](<evidencias/buffer-overflow/Captura de pantalla 2026-12-02 155759.png>)
+
 ## 9. Investigación de una vulnerabilidad real: CVE-2021-3156
 
 ### 9.1. Descripción de la vulnerabilidad
@@ -172,6 +216,13 @@ local conseguir privilegios de administrador.
 La principal medida correctora consiste en
 actualizar sudo a una versión que incorpore
 el parche de seguridad correspondiente.
+
+### Evidencias de la práctica
+
+Se incluye la captura de la comprobación de la versión de sudo instalada en el entorno de laboratorio, utilizada para contextualizar el análisis de la vulnerabilidad CVE-2021-3156.
+
+![Comprobación de la versión de sudo](evidencias/evidencias/cve-2021-3156/Cve1.png)
+
 
 ## 10. Fuzzing con AFL++
 
@@ -237,6 +288,22 @@ También he calculado su hash SHA-256 para
 comprobar la integridad del archivo y poder
 verificar que no ha sido modificado.
 
+### Evidencias de la práctica
+
+Las siguientes capturas muestran la preparación del entorno de fuzzing, la ejecución de AFL++ y la detección de entradas que provocan fallos en el programa.
+
+**Evidencia 1. Preparación y configuración del fuzzing**
+
+![Preparación de AFL++](evidencias/evidencias/fuzzing-afl/AFL1.png)
+
+**Evidencia 2. Ejecución de AFL++**
+
+![Ejecución de AFL++](evidencias/evidencias/fuzzing-afl/AFL2.png)
+
+**Evidencia 3. Detección de un fallo**
+
+![Detección de fallo con AFL++](evidencias/evidencias/fuzzing-afl/afl3.png)
+
 
 ## 11. Reversing de un binario
 
@@ -280,6 +347,19 @@ Estas comprobaciones sirven como preparación para
 la siguiente práctica, en la que se compararán
 directamente ambos ejecutables mediante diffing.
 
+### Evidencias de la práctica
+
+**Evidencia 1. Análisis con herramientas de reversing**
+
+![Reversing 1](evidencias/evidencias/evidencias/reversing-diffing/Rever1.png)
+
+**Evidencia 2. Inspección del código ensamblador**
+
+![Reversing 2](evidencias/evidencias/evidencias/reversing-diffing/Rever2.png)
+
+**Evidencia 3. Análisis de símbolos y funciones**
+
+![Reversing 3](evidencias/evidencias/evidencias/reversing-diffing/Rever3.png)
 
 ## 12. Comparación de binarios mediante Diffing
 
@@ -316,6 +396,14 @@ Esta técnica resulta útil para estudiar las
 correcciones de seguridad y comprender qué cambios
 se han introducido entre distintas versiones
 de un mismo programa.
+
+**Evidencia 4. Comparación de versiones mediante Diffing**
+
+![Diffing 1](evidencias/evidencias/evidencias/reversing-diffing/Dif1.png)
+
+**Evidencia 5. Diferencias entre el programa vulnerable y el corregido**
+
+![Diffing 2](evidencias/evidencias/evidencias/reversing-diffing/Dif2.png)
 
 ## 13. Verificación de integridad de las evidencias
 
